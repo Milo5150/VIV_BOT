@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Bot UI</title>
+    <link rel="stylesheet" href="main.css" type="text/css">
+</head>
+<body>
+<div class="Cam">
+    <section class="bot-view">
+        <h2>Bot View</h2>
+
+        <figure class="stream-card">
+            <div class="stream-frame">
+                <img id="botStream" src="http://100.86.68.76:8080/stream" alt="Live camera">
+
+            </div>
+            <figcaption class="stream-badge">LIVE</figcaption>
+        </figure>
+    </section>
+
+    <div class="bat-cont">
+        <div class="bat-lev" id="bat-fill"></div>
+        <div class="bat-per" id="bat-txt">86%</div>
+    </div>
+
+    <div class="control">
+        <button id="button1">Forward</button>
+        <button id="button2">Backwards</button>
+        <button id="button3">Right</button>
+        <button id="button4">Left</button>
+    </div>
+
+    <div id="RunMesF">Moving Forward</div>
+    <div id="RunMesB">Moving Backwards</div>
+    <div id="RunMesL">Turning Left</div>
+    <div id="RunMesR">Turning Right</div>
+</div> <!-- CLOSES .Cam -->
+
+<script src="app.js"></script>
+</body>
+</html>

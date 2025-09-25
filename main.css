@@ -1,0 +1,197 @@
+
+body {
+    font-family: sans-serif;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+
+}
+.control {
+
+    top: 20%;
+    position: relative;
+    width: 800px;
+    height: 400px;
+    background: #222;
+    border-radius: 40px; /* Rounded like a controller */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Cam{
+    position: absolute;
+    top: 50px;
+}
+    #button1{
+        background-color: #04AA6D; /* Green */
+        border: none;
+        color: white;
+        padding: 30px 64px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 14px;
+        position:  absolute;
+        top: 40px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    #button2 {
+        background-color: #04AA6D; /* Green */
+        border: none;
+        color: white;
+        padding: 30px 64px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 14px;
+        position: absolute;
+        top: 300px;
+        left: 50%;
+        transform: translateX(-50%);
+
+    }
+    #button3 {
+        background-color: #04AA6D; /* Green */
+        border: none;
+        color: white;
+        padding: 30px 64px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 16px;
+        position: absolute;
+        top: 50%;
+        left: 600px;
+        transform: translateY(-50%);
+    }
+    #button4 {
+        background-color: #04AA6D; /* Green */
+        border: none;
+        color: white;
+        padding: 30px 64px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 16px;
+        position: absolute;
+        top: 50%;
+        left: 40px;
+        transform: translateY(-50%);
+    }
+
+    #button1:hover {
+        background-color: darkseagreen;
+        text-decoration: underline;
+    }
+    #button2:hover {
+        background-color: darkseagreen;
+        text-decoration: underline;
+    }
+    #button3:hover {
+        background-color: darkseagreen;
+        text-decoration: underline;
+    }
+    #button4:hover {
+        background-color: darkseagreen;
+        text-decoration: underline;
+    }
+.bat-cont {
+    width: 100px;
+    height: 50px;
+    border: 3px solid #333;
+    border-radius: 8px;
+    position: relative;
+    right: 400px;
+    top: -400px;
+    /* Add a small head for the battery */
+}
+.bat-cont::after {
+    content: '';
+    width: 10px;
+    height: 20px;
+    background-color: #333;
+    position: absolute;
+    top: 50%;
+    right: -13px;
+    transform: translateY(-50%);
+    border-radius: 0 3px 3px 0;
+}
+
+.bat-lev {
+    height: 100%;
+    width: 86px; /* This will be set by JavaScript */
+    background-color: #4caf50;
+    transition: width 0.5s ease-in-out;
+}
+
+.bat-per {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: sans-serif;
+    font-weight: bold;
+}
+#RunMesF, #RunMesB,#RunMesL,#RunMesR {
+    position: absolute;
+    top: 42%;
+
+    text-align: center;
+    color: saddlebrown;
+    font-size: 90px;
+
+}
+.bot-view { max-width: 1080px;  }
+.bot-view h2 { margin: 0 0 12px; }
+
+/* The surrounding card (optional) */
+.stream-card{
+    width: min(90vw, 720px);            /* control overall width */
+    margin: 0 auto 28px;       /* center it */
+    padding: 8px;
+    border-radius: 12px;
+    background: #1f1f1f;
+    box-shadow: 0 10px 24px rgba(0,0,0,.35);
+}
+
+/* The fixed-size video viewport */
+.stream-frame{
+    width: 100%;
+    aspect-ratio: 21 / 9;      /* or 16/9 or any ratio you like */
+    /* If you prefer exact pixels instead of aspect-ratio, comment line above and use:
+       height: 260px;  */
+    border-radius: 10px;
+    overflow: hidden;
+    background: #0d0d0d;       /* shows as letterbox if using 'contain' */
+}
+
+/* Force the stream to stay inside the viewport */
+.stream-frame img{
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;         /* crop to fill; use 'contain' to show full frame with bars */
+    /* Prevent layout jumps if the browser reads intrinsic size */
+    max-width: 100% !important;
+    max-height: 100% !important;
+}
+
+/* optional “LIVE” badge */
+.stream-badge{
+    position: absolute;
+    top: 55px; left: 55px;
+    background: #12b886;
+    color: #0b0b0b;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    letter-spacing: .02em;
+    box-shadow: 0 4px 14px rgba(0,0,0,.35);
+}
